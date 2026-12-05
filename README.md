@@ -4,7 +4,7 @@
 
 OpenTrail: gameplay mods for Spintires: MudRunner, built from the game's own files, plus the tools that build and check them.
 
-[![Status](https://img.shields.io/badge/status-stable-brightgreen)](#) [![Release](https://img.shields.io/github/v/release/ALEXalesha/MudRunnerMods)](https://github.com/ALEXalesha/MudRunnerMods/releases/latest) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![MudRunner](https://img.shields.io/badge/MudRunner-mods-1B2838?logo=steam&logoColor=white)](https://store.steampowered.com/app/675010/) [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org/) [![Built with Claude Code](https://img.shields.io/badge/Built_with-Claude_Code-D97757?logo=claude&logoColor=white)](https://claude.com/claude-code)
+[![Status](https://img.shields.io/badge/status-stable-brightgreen)](#) [![Release](https://img.shields.io/github/v/release/MechtaFork/MudRunnerMods)](https://github.com/MechtaFork/MudRunnerMods/releases/latest) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![MudRunner](https://img.shields.io/badge/MudRunner-mods-1B2838?logo=steam&logoColor=white)](https://store.steampowered.com/app/675010/) [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org/) [![Built with Claude Code](https://img.shields.io/badge/Built_with-Claude_Code-D97757?logo=claude&logoColor=white)](https://claude.com/claude-code)
 
 Code, tests and docs are written by Claude (Anthropic) in Claude Code. Ideas, testing and decisions - Alexey.
 
@@ -18,7 +18,7 @@ The repository holds no game files. `tools/build_mods.py` reads the class XML fr
 
 ## Quick start (release 1.0.0)
 
-Download from the [latest release](https://github.com/ALEXalesha/MudRunnerMods/releases/latest):
+Download from the [latest release](https://github.com/MechtaFork/MudRunnerMods/releases/latest):
 
 | File | What it is |
 |---|---|

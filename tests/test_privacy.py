@@ -29,7 +29,7 @@ class PrivacyTest(unittest.TestCase):
 
     def test_public_remote_host_is_not_private(self):
         # law: GitHub (CI checkout) is public, any other remote host is private
-        for url in ("https://github.com/ALEXalesha/MudRunnerMods", "https://x-access-token:t@github.com/a/b.git",
+        for url in ("https://github.com/MechtaFork/MudRunnerMods", "https://x-access-token:t@github.com/a/b.git",
                     "https://GitHub.com/a/b"):
             self.assertIsNone(common.private_host(url), url)
         for host in ("192.168.7.9", "gitea.home.lan", "10.0.0.5"):
